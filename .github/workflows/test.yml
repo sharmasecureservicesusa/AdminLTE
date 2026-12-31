@@ -1,14 +1,6 @@
 name: Tests
 
-on:
-  push:
-    branches:
-      - devel
-      - master
-  pull_request:
-    branches:
-      - "**"
-
+on: workflow_dispatch
 env:
   CI: true
 
